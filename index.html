@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hogwarts Legacy - Добро пожаловать в мир магии</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Fixed Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-magic"></i>
+                <span>Hogwarts Legacy</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Главная</a></li>
+                <li><a href="#about" class="nav-link">Об игре</a></li>
+                <li><a href="#gallery" class="nav-link">Галерея</a></li>
+                <li><a href="#houses" class="nav-link">Факультеты</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-background">
+            <div class="castle-bg"></div>
+            <div class="fog-overlay"></div>
+            <div class="fog-layer fog-1"></div>
+            <div class="fog-layer fog-2"></div>
+            <div class="fog-layer fog-3"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title glitch-text" data-text="Добро пожаловать в мир Hogwarts Legacy" data-aos="fade-up" data-aos-duration="1500">
+                Добро пожаловать в мир<br>
+                <span class="highlight">Hogwarts Legacy</span>
+            </h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1500">
+                Откройте для себя магический мир Хогвартса XIX века
+            </p>
+            <button class="cta-button" data-aos="fade-up" data-aos-delay="600" data-aos-duration="1500" onclick="scrollToSection('about')">
+                <span>Узнать больше</span>
+                <i class="fas fa-chevron-down"></i>
+            </button>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Об игре</h2>
+            
+            <div class="about-grid">
+                <div class="about-card neon-border holographic" data-aos="fade-right" data-aos-delay="200">
+                    <div class="card-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Сюжет</h3>
+                    <p>Погрузитесь в увлекательную историю студента Хогвартса XIX века, который обладает редкой способностью воспринимать и использовать древнюю магию. Раскройте тайны заговора гоблинов и темных волшебников.</p>
+                </div>
+
+                <div class="about-card neon-border holographic" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Геймплей</h3>
+                    <p>Исследуйте открытый мир, изучайте заклинания, варите зелья, приручайте магических существ и сражайтесь с темными силами. Ваши выборы определят судьбу волшебного мира.</p>
+                </div>
+
+                <div class="about-card neon-border holographic" data-aos="fade-left" data-aos-delay="600">
+                    <div class="card-icon">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <h3>Магия</h3>
+                    <p>Овладейте десятками заклинаний, от простых чар до могущественных боевых заклятий. Комбинируйте магию для создания уникальных тактик в бою и решения головоломок.</p>
+                </div>
+            </div>
+
+            <div class="houses-preview" data-aos="fade-up" data-aos-delay="800">
+                <h3>Выберите свой факультет</h3>
+                <p>Присоединитесь к одному из четырех факультетов Хогвартса, каждый из которых имеет свою уникальную историю, традиции и магические способности.</p>
+                <div class="houses-icons">
+                    <div class="house-icon gryffindor" title="Гриффиндор">🦁</div>
+                    <div class="house-icon slytherin" title="Слизерин">🐍</div>
+                    <div class="house-icon ravenclaw" title="Когтевран">🦅</div>
+                    <div class="house-icon hufflepuff" title="Пуффендуй">🦡</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Галерея</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://pixabay.com/get/g9bb9bedc88747f1be71c59c40e054f477b110a46a8beaac5fb9b2edb0587217ef084853247847e96a4d97bf53388cc08f08c8bb9b2e08669a2fb501d80347c59_1280.jpg" alt="Хогвартс">
+                    <div class="gallery-overlay">
+                        <h3>Замок Хогвартс</h3>
+                        <p>Величественный замок в шотландских горах</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://pixabay.com/get/ga3e7c06880dbdcb36a7092fbb1094b1af5f0df020a30eacda7b9fa0ef20e392b249d912f38500bdceafde0ac2c25acfa96a2a9b19876cb4a7738d6bf3d02812b_1280.jpg" alt="Геймплей">
+                    <div class="gallery-overlay">
+                        <h3>Магические битвы</h3>
+                        <p>Эпические сражения с темными силами</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://pixabay.com/get/g0219627a88133c4ef96f5a8a938f8d7d1a6670d686e7d25957f61a5ad140840922d84166009af6ab63e4b652fca964e491a5d00816615c69145a5688b1c0a2b5_1280.jpg" alt="Магия">
+                    <div class="gallery-overlay">
+                        <h3>Заклинания</h3>
+                        <p>Овладейте искусством магии</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://pixabay.com/get/g7933bf80574fbf0819fb541db94e05dd8361486a4a7211067150411ff12da4236fb2f4d737746060014d750fb0bd5c14e26dbbe2fc3243abed019216f1b3aaef_1280.jpg" alt="Исследование">
+                    <div class="gallery-overlay">
+                        <h3>Исследование мира</h3>
+                        <p>Откройте тайны волшебного мира</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="https://pixabay.com/get/gc2e223ac1805fafd9b893bdc865b9e6333ad314c803e32b54e697d3fdce87613ff8b709c58b031e89a00ceead5590481de0f62eee22ede85d428b016115c18b9_1280.jpg" alt="Магические существа">
+                    <div class="gallery-overlay">
+                        <h3>Магические существа</h3>
+                        <p>Встретьте удивительных созданий</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="600">
+                    <img src="https://pixabay.com/get/g875aeb950235139d180781007eff17b1bb1c760b6bbaeae0c204a54022322d05d0fd948477064cc260c14795a78ee5c03db74eba61a072b6ab8b5ae9b9abc95c_1280.jpg" alt="Зелья">
+                    <div class="gallery-overlay">
+                        <h3>Искусство зельеварения</h3>
+                        <p>Создавайте могущественные зелья</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Houses Selection Section -->
+    <section id="houses" class="houses">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Выберите свой факультет</h2>
+            
+            <div class="houses-grid">
+                <div class="house-card gryffindor neon-border" data-aos="fade-up" data-aos-delay="100" onclick="selectHouse('gryffindor')">
+                    <div class="house-logo">🦁</div>
+                    <h3>Гриффиндор</h3>
+                    <div class="house-colors">
+                        <span class="color red"></span>
+                        <span class="color gold"></span>
+                    </div>
+                </div>
+
+                <div class="house-card slytherin neon-border" data-aos="fade-up" data-aos-delay="200" onclick="selectHouse('slytherin')">
+                    <div class="house-logo">🐍</div>
+                    <h3>Слизерин</h3>
+                    <div class="house-colors">
+                        <span class="color green"></span>
+                        <span class="color silver"></span>
+                    </div>
+                </div>
+
+                <div class="house-card ravenclaw neon-border" data-aos="fade-up" data-aos-delay="300" onclick="selectHouse('ravenclaw')">
+                    <div class="house-logo">🦅</div>
+                    <h3>Когтевран</h3>
+                    <div class="house-colors">
+                        <span class="color blue"></span>
+                        <span class="color bronze"></span>
+                    </div>
+                </div>
+
+                <div class="house-card hufflepuff neon-border" data-aos="fade-up" data-aos-delay="400" onclick="selectHouse('hufflepuff')">
+                    <div class="house-logo">🦡</div>
+                    <h3>Пуффендуй</h3>
+                    <div class="house-colors">
+                        <span class="color yellow"></span>
+                        <span class="color black"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="house-description" class="house-description" style="display: none;">
+                <div class="description-content">
+                    <div class="description-logo"></div>
+                    <div class="description-text">
+                        <h3 class="house-name"></h3>
+                        <p class="house-info"></p>
+                        <div class="house-traits">
+                            <h4>Качества:</h4>
+                            <ul class="traits-list"></ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-magic"></i> Hogwarts Legacy</h3>
+                    <p>Откройте для себя магический мир Хогвартса XIX века в этой захватывающей RPG-игре.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Быстрые ссылки</h4>
+                    <ul>
+                        <li><a href="#hero">Главная</a></li>
+                        <li><a href="#about">Об игре</a></li>
+                        <li><a href="#gallery">Галерея</a></li>
+                        <li><a href="#houses">Факультеты</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Следите за нами</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Hogwarts Legacy Fan Site. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
